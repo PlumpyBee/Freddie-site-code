@@ -1094,4 +1094,4 @@ VX .pf-hx{position:relative!important;left:auto!important;right:auto!important;b
 #site .ah71 .mkact button:not(.mklaunch):hover{background:rgba(255,255,255,.08)}
 #site .ah71 :is(.mkgo,.mkcols button,.mkact button,.mkdel,.mkname input):focus-visible{outline:3px solid #7ff3e4;outline-offset:3px}
 #site .ah71 .mknote{margin:0;font:400 12px/1.45 var(--fb);color:rgba(254,253,246,.6);text-align:center}
-#site .ah71 .mkdel{position:absolute;z-index:3;width:100px;min-height:30px;border-radius:99px;border:1px solid rgba(255,185,160,.6);background:rgba(3,20,26,.85);color:#ffcbb8;font:600 10px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}}
+#site .ah71 .mkdel{position:absolute;z-index:3;width:auto;white-space:nowrap;padding:0 14px;min-height:32px;border-radius:99px;border:1px solid rgba(255,185,160,.6);background:rgba(3,20,26,.85);color:#ffcbb8;font:600 10px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}}
